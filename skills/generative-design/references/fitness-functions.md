@@ -195,6 +195,8 @@ Goal: MINIMIZE (0 = compliant)
 Units: dimensionless
 Notes: Maximum travel distance to nearest exit per fire code.
        IBC: 75m unsprinklered, 90m sprinklered (200ft / 300ft).
+       Brazil: limit from the state fire-brigade table (e.g. Sao Paulo IT-11),
+       by occupancy group, number of exits and sprinklers -- read it per project.
        Compute via shortest path from each occupied point to nearest exit.
        This is typically a constraint (= 0 required) rather than an optimization objective.
 ```

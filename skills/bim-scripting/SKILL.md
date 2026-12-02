@@ -717,9 +717,16 @@ Model checking verifies that a BIM model meets predefined rules. Categories:
 1. **Data completeness** --- required parameters are filled.
 2. **Naming conventions** --- element names follow organizational standards.
 3. **Spatial containment** --- elements are properly hosted on levels/rooms.
-4. **Classification compliance** --- elements have correct Uniclass/OmniClass codes.
+4. **Classification compliance** --- elements have correct Uniclass/OmniClass codes (in Brazil, ABNT NBR 15965 classification tables).
 5. **Geometric validity** --- no zero-thickness walls, no overlapping elements.
 6. **Design standards** --- minimum room sizes, maximum corridor lengths, accessibility clearances.
+
+**Brazilian context:** information management follows ABNT NBR ISO 19650-1 to -5 (2025)
+and -6 (2026); IFC is ABNT NBR ISO 16739-1:2026. Public works must prefer BIM
+(Lei 14.133/2021, art. 19, par. 3; Decreto 10.306/2020 for federal works). Typical
+rule sets for automated checks: ABNT NBR 9050:2020 accessibility clearances (0.80 m
+doors, 1.50 m turning circle, 8.33% ramps), state fire-brigade egress instructions
+(Sao Paulo IT-11 / ABNT NBR 9077:2025), and municipal Codigo de Obras room sizes.
 
 ### Clash Detection Types
 

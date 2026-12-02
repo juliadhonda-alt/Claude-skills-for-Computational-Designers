@@ -186,6 +186,15 @@ fisheye luminance image from the occupant's viewpoint.
 - Uniformity ratio (minimum DF / average DF) >= 0.4.
 - View of sky from desk height (requirement for higher credits).
 
+**Brazil -- ABNT NBR 15215 + NBR 15575 + PBE Edifica INI-C**
+- ABNT NBR 15215 (Parts 1-4) defines daylight concepts, calculation and assessment
+  procedures; Part 3 (2024) adds sunlight-exposure assessment for dwellings.
+- ABNT NBR 15575-1 sets minimum daylight and artificial-lighting levels per room for
+  housing; municipal Codigo de Obras adds window-to-floor-area ratios.
+- PBE Edifica INI-C (Portaria Inmetro 309/2022) credits daylight use in the energy label
+  for commercial/public buildings; NBR ISO/CIE 8995-1 gives target illuminances
+  (e.g. 500 lux offices) for daylight-linked dimming studies.
+
 ### Simulation Engines
 
 **Radiance**
@@ -383,6 +392,9 @@ EPW (EnergyPlus Weather) files contain hourly data for a typical meteorological 
 
 **Sources**: EnergyPlus.net, Climate.OneBuilding.org (most comprehensive), ASHRAE IWEC2,
 Meteonorm (commercial, can generate for any location).
+For Brazil, Climate.OneBuilding.org TMYx files are built from INMET stations; LabEEE/UFSC
+publishes the weather files and city lists used for ABNT NBR 15575 thermal simulation and
+the 2024 bioclimatic zoning (ABNT NBR 15220-3:2024, zones 1-6 assigned per municipality).
 
 **TMY methodology**: Typical Meteorological Year data is constructed by selecting the
 most representative month from a 15–30 year record for each calendar month. TMY data

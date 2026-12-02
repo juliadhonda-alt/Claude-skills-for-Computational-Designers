@@ -294,6 +294,7 @@ Avoidance strategies:
 ## Safety
 
 - **ISO 10218-1/2**: Safety requirements for industrial robots and robot systems.
+- **Brazil**: NR-12 (Ministry of Labour regulation on safety of machinery and equipment) is mandatory for CNC machines and robot cells in workshops and factories; on construction sites NR-18 also applies.
 - **ISO/TS 15066**: Collaborative robot safety (force and pressure limits).
 - Safeguarding: physical fencing (minimum 1.4m height), light curtains, safety-rated laser scanners, pressure-sensitive mats.
 - E-stop buttons within reach from all access points.

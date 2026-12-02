@@ -1,7 +1,7 @@
 {
   "name": "computational-design-skills",
-  "version": "1.0.0",
-  "description": "18 specialized Claude Code skills for computational design in AEC covering parametric modeling, generative design, computational geometry, algorithmic patterns, structural computation, environmental simulation, facade engineering, digital fabrication, BIM scripting, interoperability, optimization methods, data-driven design, mesh processing, design automation, and machine learning for AEC. References 50+ pioneers and frameworks including Patrik Schumacher, Greg Lynn, Neri Oxman, Achim Menges, and standards from buildingSMART, Ladybug Tools, ASHRAE, Eurocode, and more. Includes 7 Python calculators.",
+  "version": "1.0.1",
+  "description": "18 specialized Claude Code skills for computational design in AEC covering parametric modeling, generative design, computational geometry, algorithmic patterns, structural computation, environmental simulation, facade engineering, digital fabrication, BIM scripting, interoperability, optimization methods, data-driven design, mesh processing, design automation, and machine learning for AEC. References 50+ pioneers and frameworks including Patrik Schumacher, Greg Lynn, Neri Oxman, Achim Menges, and standards from buildingSMART, Ladybug Tools, ASHRAE, Eurocode, Brazilian ABNT NBRs (15215, 15575, 15220, 6123, 15421, 15965, NBR ISO 19650), and more. Includes 7 Python calculators.",
   "author": {
     "name": "Abhinav Bhardwaj",
     "copyright": "Copyright (c) 2026 Abhinav Bhardwaj. All rights reserved."
@@ -32,6 +32,9 @@
     "form-finding",
     "panelization",
     "robotic-fabrication",
-    "data-driven-design"
+    "data-driven-design",
+    "Brazil",
+    "ABNT",
+    "NBR"
   ]
 }
