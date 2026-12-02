@@ -429,6 +429,8 @@ Delta_Cp (windward - leeward) for cross ventilation:
 | BREEAM (Energy)        | UK / International| Performance| EPR reduction credits               |
 | Green Star (Energy)    | Australia    | Performance | Reference building comparison           |
 | NABERS (operational)   | Australia    | Operational | Actual measured energy performance       |
+| PBE Edifica INI-C/INI-R| Brazil       | Performance + simplified| ENCE A-E label vs reference building (Portaria Inmetro 309/2022) |
+| ABNT NBR 15575 (thermal)| Brazil      | Simplified or simulation| Housing: PHFT (% hours in operative-temperature band), Tomax/Tomin and thermal load vs reference model |
 
 ### Passive House Requirements
 
@@ -443,6 +445,18 @@ Delta_Cp (windward - leeward) for cross ventilation:
 | Ventilation            | MVHR with >= 75% heat recovery   | Mandatory for airtight envelope|
 
 ---
+
+### Brazil: NBR 15575 Thermal Simulation Workflow
+
+1. Identify the municipality's zone in ABNT NBR 15220-3:2024 (city list in ABNT TR 15220-3-1).
+2. Try the simplified procedure (wall/roof U and thermal capacity limits, opening ratios)
+   from the current NBR 15575-4/-5 tables.
+3. If it fails, model the dwelling (EnergyPlus is the usual engine) twice: the real
+   design and the reference model defined in NBR 15575-1, with the prescribed weather
+   file, occupancy and natural-ventilation schedules.
+4. Compare PHFT, Tomax/Tomin and annual thermal load to reach the minimum (M),
+   intermediate (I) or superior (S) level.
+5. For INI-R/INI-C labels, follow the Inmetro method (simplified metamodel or simulation).
 
 ## 10. Net Zero Energy Methodology
 

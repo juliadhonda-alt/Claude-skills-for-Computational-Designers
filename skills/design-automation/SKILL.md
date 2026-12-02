@@ -877,7 +877,7 @@ Log levels: DEBUG (detailed computation), INFO (workflow steps), WARNING (non-cr
 3. **Core placement**: Position cores (elevator, stairs, shafts) considering structural, egress, and efficiency requirements
 4. **Unit arrangement**: Pack unit types into floor plate around core; maximize units per floor; ensure all units have exterior windows; check corridor length
 5. **Stacking**: Assign unit types to floors; align wet walls vertically; vary unit mix by floor level
-6. **Code checking**: Run automated egress, fire safety, accessibility, and daylight compliance checks
+6. **Code checking**: Run automated egress, fire safety, accessibility, and daylight compliance checks (for Brazil: state fire IT + ABNT NBR 9077:2025 egress, NBR 9050:2020 accessibility, NBR 15575 housing performance, municipal Codigo de Obras and zoning CA/TO limits)
 7. **Output**: Typical floor plans, unit mix schedule, area tabulation, compliance report
 
 ### 9.4 Automated Site Grading

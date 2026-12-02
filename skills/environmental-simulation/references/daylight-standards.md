@@ -165,6 +165,23 @@ BREEAM accepts:
 
 ---
 
+## 3A. Brazil: ABNT NBR 15215 and Related Requirements
+
+- **ABNT NBR 15215 (Parts 1-4):** daylighting terminology, calculation methods,
+  assessment procedures and measurement. Part 3 (2024) includes sunlight-exposure
+  assessment, relevant for dense residential zones.
+- **ABNT NBR 15575-1:** minimum daylight/artificial lighting per room in housing
+  (performance levels M/I/S).
+- **ABNT NBR ISO/CIE 8995-1:** maintained illuminance for workplaces; use as the
+  threshold for sDA-type metrics or dimming studies.
+- **Municipal Codigo de Obras:** prescriptive minimum window area as a fraction of
+  floor area (commonly 1/6 to 1/8 for habitable rooms) -- easy to encode as a
+  parametric constraint.
+- **PBE Edifica INI-C:** daylight contribution in the commercial/public energy label.
+- Simulation workflow: Radiance/Ladybug as in Sections 5-7, with Brazilian TMYx EPW
+  files; latitudes from ~5 N to ~34 S, so solar control often dominates on north and
+  west facades.
+
 ## 4. Radiance Material Database
 
 ### Opaque Materials (Plastic Primitive)

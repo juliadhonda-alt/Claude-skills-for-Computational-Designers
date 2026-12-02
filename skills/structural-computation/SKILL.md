@@ -90,8 +90,8 @@ Structural FEA meshes differ fundamentally from visualization/rendering meshes:
 - **Line load (distributed)** -- Force per unit length along a beam element. Units: kN/m, kip/ft.
 - **Area load (pressure)** -- Force per unit area on shell/plate elements. Units: kN/m², psf.
 - **Self-weight** -- Gravity applied to all elements based on material density. Acceleration: g = 9.81 m/s² (32.2 ft/s²).
-- **Wind load** -- Pressure distribution from wind codes (EN 1991-1-4, ASCE 7-22 Ch. 26-31). Varies with height, exposure, building shape.
-- **Seismic load** -- Equivalent lateral force (ELF) or response spectrum analysis per EN 1998 or ASCE 7-22 Ch. 11-23.
+- **Wind load** -- Pressure distribution from wind codes (EN 1991-1-4, ASCE 7-22 Ch. 26-31, ABNT NBR 6123:2023 in Brazil). Varies with height, exposure, building shape.
+- **Seismic load** -- Equivalent lateral force (ELF) or response spectrum analysis per EN 1998, ASCE 7-22 Ch. 11-23, or ABNT NBR 15421:2023 (Brazil, mostly low seismicity).
 - **Thermal load** -- Temperature change causing expansion/contraction. Gradient through cross-section causes bending.
 - **Prestress** -- Applied internal force (post-tensioning tendons, cable pretension).
 
@@ -101,6 +101,7 @@ Structural design requires checking multiple load combinations per code. Key com
 
 - **Eurocode ULS**: 1.35G + 1.5Q (fundamental); with psi factors for multiple variable actions
 - **ASCE 7 LRFD**: 1.2D + 1.6L (gravity dominant); 1.2D + 1.0E + L (seismic); 0.9D + 1.0W (uplift)
+- **ABNT NBR 8681 / NBR 6118 (Brazil) ULS normal combination**: 1.4G + 1.4Q in the general case, with psi0 reduction for secondary variable actions; loads from NBR 6120:2019, wind from NBR 6123:2023. Steel per NBR 8800:2024, timber per NBR 7190:2022
 
 See `references/fea-fundamentals.md` for complete load combination tables with psi factors.
 
